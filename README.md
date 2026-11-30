@@ -69,26 +69,6 @@ QR Screen Sharing
 5. Complete the connection process.
 6. Screen mirroring launches through scrcpy.
 
-Project Structure
-
-AMO-STRIKE-PRO/
-├── amo-strike.py
-├── requirements.txt
-├── README.md
-├── assets/
-│   └── amos-strike-screen-sharing.png
-├── connection/
-├── config/
-├── core/
-├── interface/
-├── modules/
-├── utils/
-├── installer/
-├── logs/
-├── downloads/
-├── recordings/
-└── screenshots/
-
 Purpose
 
 AMO-STRIKE PRO is developed as a practical platform for Android device interaction, technical exploration, and authorized mobile security testing.
