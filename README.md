@@ -1,117 +1,76 @@
-```{=html}
-<p align="center">
-```
-`<img src="assets/amos-strike-screen-sharing.png" alt="AMO-STRIKE PRO" width="100%">`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<h1 align="center">
-```
 AMO-STRIKE PRO
-```{=html}
-</h1>
-```
-```{=html}
-<h3 align="center">
-```
-ADVANCED ANDROID CONTROL & SECURITY TOOLKIT
-```{=html}
-</h3>
-```
-```{=html}
+
 <p align="center">
-```
-Explore • Connect • Control
-```{=html}
-</p>
-```
+  <img src="assets/amos-strike-screen-sharing.png" alt="AMO-STRIKE PRO - Android Screen Sharing" width="100%">
+</p><h2 align="center">ADVANCED ANDROID CONTROL & SECURITY TOOLKIT</h2><p align="center">
+  Explore. Connect. Control.
+</p>---
 
-------------------------------------------------------------------------
+Overview
 
-## Overview
+AMO-STRIKE PRO is an advanced Android device management and cybersecurity toolkit designed to provide a unified environment for connecting to, managing, monitoring, and interacting with Android devices.
 
-**AMO-STRIKE PRO** is an Android device management and cybersecurity
-toolkit designed to bring device connectivity, screen sharing, device
-information, application management, file operations, and other Android
-interaction capabilities into one unified platform.
+The project brings together wireless connectivity, screen sharing, device information, application management, file operations, and other Android interaction capabilities.
 
-It is intended for Android enthusiasts, developers, and cybersecurity
-professionals exploring Android device functionality and conducting
-authorized mobile security testing.
+Built for Android enthusiasts, developers, and cybersecurity professionals who want to explore Android device functionality and develop practical mobile security skills.
 
-## Features
+Features
 
--   **Wireless Connectivity** --- Connect to Android devices over a
-    wireless network.
--   **QR Screen Sharing** --- Pair through Android Wireless Debugging QR
-    codes and launch screen mirroring with scrcpy.
--   **Device Information** --- Retrieve information from connected
-    Android devices.
--   **File Management** --- Browse and manage files on connected
-    devices.
--   **Application Management** --- View and manage installed
-    applications.
--   **Screen Capture** --- Capture screenshots and record device
-    screens.
--   **ADB Shell** --- Interact with Android through a command-line
-    shell.
--   **Connection Management** --- Manage device connections and related
-    services.
+- Wireless Connectivity — Connect to Android devices wirelessly.
+- QR Screen Sharing — Pair devices through Android Wireless Debugging QR codes and launch screen mirroring.
+- Device Information — Retrieve information about connected Android devices.
+- File Management — Browse and manage files on connected devices.
+- Application Management — Explore and manage installed applications.
+- Screen Capture — Capture screenshots and record device screens.
+- Device Interaction — Access device operations through an organized interface.
+- ADB Shell — Interact with the Android system through a command-line shell.
+- Connection Management — Manage device connections and restart connection services.
 
-## Requirements
+Requirements
 
--   Linux operating system (Kali Linux recommended)
--   Python 3
--   Android Debug Bridge (ADB)
--   scrcpy
--   Android device with Developer Options enabled
--   Wireless Debugging support for QR-based pairing
--   Computer and Android device connected to a network that allows them
-    to communicate
+- Linux operating system (Kali Linux recommended)
+- Python 3
+- Android Debug Bridge (ADB)
+- scrcpy
+- Android device with Developer Options enabled
+- Wireless Debugging support for QR-based wireless pairing
+- Network connectivity between the computer and Android device
 
-## Installation
+Installation
 
 Clone the repository:
 
-``` bash
 git clone https://github.com/YOUR-USERNAME/AMO-STRIKE-PRO.git
+
+Enter the project directory:
+
 cd AMO-STRIKE-PRO
-```
 
-Install Python dependencies:
+Install dependencies:
 
-``` bash
 pip install -r requirements.txt
-```
 
-Install ADB and scrcpy using your Linux distribution's package manager
-if they are not already installed.
+Ensure ADB and scrcpy are installed and accessible from your terminal.
 
-## Usage
+Usage
 
-Start AMO-STRIKE PRO:
+Launch AMO-STRIKE PRO:
 
-``` bash
 python3 amo-strike.py
-```
 
-Connect your Android device and choose an operation from the interface.
+Connect your Android device and select the desired operation from the interface.
 
-### QR Screen Sharing
+QR Screen Sharing
 
-1.  Open **Developer Options** on your Android device.
-2.  Enable **Wireless Debugging**.
-3.  Launch **QR Screen Mirror** in AMO-STRIKE PRO.
-4.  Open the QR pairing option from the Wireless Debugging screen on
-    Android.
-5.  Scan the QR code displayed by AMO-STRIKE PRO.
-6.  Once pairing and connection complete, scrcpy launches the screen
-    mirror.
+1. Open Developer Options on your Android device.
+2. Enable Wireless Debugging.
+3. Launch the QR Screen Sharing feature.
+4. Scan the displayed QR code using the QR pairing option inside Android Wireless Debugging.
+5. Complete the connection process.
+6. Screen mirroring launches through scrcpy.
 
-## Project Structure
+Project Structure
 
-``` text
 AMO-STRIKE-PRO/
 ├── amo-strike.py
 ├── requirements.txt
@@ -129,32 +88,26 @@ AMO-STRIKE-PRO/
 ├── downloads/
 ├── recordings/
 └── screenshots/
-```
 
-## Purpose
+Purpose
 
-AMO-STRIKE PRO brings Android device interaction and management
-functions together in a single interface. It is developed as a practical
-learning and development platform for understanding Android
-connectivity, device operations, and mobile security workflows.
+AMO-STRIKE PRO is developed as a practical platform for Android device interaction, technical exploration, and authorized mobile security testing.
 
-## Responsible Use
+The project aims to bring multiple Android management and security-related operations together in one accessible interface.
 
-Use AMO-STRIKE PRO only with devices you own or have explicit permission
-to access and test. The project is intended for education, development,
-device administration, and authorized security testing.
+Responsible Use
 
-## License
+AMO-STRIKE PRO is intended for educational purposes, development, device administration, and authorized security testing.
 
-See the [LICENSE](LICENSE) file for licensing information.
+Only connect to and interact with devices you own or have explicit permission to test.
 
-------------------------------------------------------------------------
+License
 
-```{=html}
+See the "LICENSE" (LICENSE) file for licensing information.
+
+---
+
 <p align="center">
-```
-`<strong>`{=html}AMO-STRIKE PRO`</strong>`{=html}`<br>`{=html} CONTROL •
-CONNECT • EXECUTE
-```{=html}
+  <b>AMO-STRIKE PRO</b><br>
+  CONTROL • CONNECT • EXECUTE
 </p>
-```
